@@ -15,12 +15,13 @@ Acompanhar as aulas, seguir o material do curso, escrever resumos e guardar as a
 | [Cap. 5](resumos/cap05-suportes-e-resistencias.md) | Suportes e Resistências |
 | [Cap. 6](resumos/cap06-linhas-de-tendencia.md) | Linhas de Tendência |
 | [Cap. 7](resumos/cap07-volume.md) | Volume |
+| [Cap. 11](resumos/cap11-medias-moveis.md) | Médias Móveis |
 
 **Resumo completo para imprimir (caps. 3, 5, 6 e 7):** [PDF](resumos/resumo-capitulos-3-5-6-7.pdf) · [HTML](resumos/resumo-capitulos-3-5-6-7.html)
 
 **Resumo em 1 página:** [versão em tópicos](resumos/resumo-1-pagina-versao-topicos.pdf) · [versão cola (tabela + desenhos)](resumos/resumo-1-pagina-versao-cola.pdf)
 
-**Cap. 3 em texto corrido (Word, 1 página):** [resumo-cap3-teoria-de-dow.docx](resumos/resumo-cap3-teoria-de-dow.docx)
+**Em texto corrido (Word):** [Cap. 3 — Teoria de Dow](resumos/resumo-cap3-teoria-de-dow.docx) · [Cap. 11 — Médias Móveis](resumos/resumo-cap11-medias-moveis.docx)
 
 Também: [glossário de termos](resumos/glossario.md) (tradução literal do livro → termo usado no mercado brasileiro).
 
