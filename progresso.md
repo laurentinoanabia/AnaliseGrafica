@@ -25,3 +25,4 @@
 - **2026-11-26** — Resumo completo dos caps. 3, 5, 6 e 7 em PDF para imprimir (7 páginas, com figuras e mini glossário).
 - **2026-11-26** — Resumo dos 4 capítulos em 1 página, em duas versões (tópicos e cola).
 - **2026-11-26** — Resumo do cap. 3 (Teoria de Dow) em parágrafos, arquivo Word de 1 página.
+- **2026-12-03** — TIMS3: cruzamento de médias móveis 9 e 21 (MA Cross), 5 operações, +0,70%.
