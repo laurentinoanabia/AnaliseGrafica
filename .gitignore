@@ -1,2 +1,3 @@
-*.pdf
+# PDFs do livro do curso (direitos autorais) ficam fora do repositório:
+material-do-curso/
 .DS_Store
