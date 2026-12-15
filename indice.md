@@ -49,7 +49,7 @@ Referências comuns a todas: Buy and Hold **−4,97%** (24,73 → 23,50) e Teór
 **Como os preços foram conferidos:** com as cotações diárias da ALOS3 (Yahoo Finance, fechamento sem ajuste) já salvas em [atividades/dados/alos3-diario-2025-09-a-2026-10.csv](atividades/dados/alos3-diario-2025-09-a-2026-10.csv). O TradingView pode diferir em centavos.
 
 ## Fotos originais
-As fotos do caderno, dos slides e das fichas ficam guardadas fora do site, na pasta do projeto.
+As fotos das fichas estão em [atividades/img/](atividades/img/). As fotos do caderno e dos slides ficam na pasta do projeto (`fotos-caderno/` e `fotos-slides/`) e não vão para o site, porque os slides são material do professor.
 
 ## Gabarito
 **Atividade 1:** (1) resistência; (2) dor (prejuízo) e arrependimento (oportunidade perdida); (3) 23,96 ÷ 136,39 = 17,57%.

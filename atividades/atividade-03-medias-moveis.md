@@ -7,7 +7,7 @@ tags: [atividade, alos3, medias-moveis, mms, cruzamento, boleta]
 # Atividade 3 (Trade003): Médias móveis
 
 **Ativo:** ALOS3 · **Médias:** MMS 9 e MMS 21 · **1 ação por operação**
-**Teoria:** [Médias móveis e MACD](../temas/medias-moveis-e-macd.md)
+**Teoria:** [Médias móveis e MACD](../temas/medias-moveis-e-macd.md) · **Fotos:** [ficha](img/trade003-ficha.jpg) · [anotações](img/trade003-anotacoes.jpg)
 
 ## Regras [anotações da ficha]
 - **M&P (preço × média):** compra quando o preço cruza a média para cima; venda quando cruza para baixo.

@@ -6,7 +6,7 @@ tags: [atividade, alos3, padroes-graficos, projecao, pendente]
 
 # Atividade 6 (Trade006): Padrões gráficos com projeção
 
-**Status:** ficha em branco (entregue em 14/12/2026)
+**Status:** ficha em branco (entregue em 14/12/2026) · **Foto:** [img/trade006-ficha-em-branco.jpg](img/trade006-ficha-em-branco.jpg)
 **Teoria:** [Padrões gráficos e projeção](../temas/padroes-graficos.md)
 
 ## Enunciado [ficha]

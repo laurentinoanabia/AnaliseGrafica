@@ -7,7 +7,7 @@ tags: [atividade, alos3, macd, linha-de-sinal, boleta]
 # Atividade 4 (Trade004): MACD e MACDS
 
 **Ativo:** ALOS3 · **Janela no cabeçalho da ficha:** 01/10/2025 a 30/10/2026 · **1 ação por operação**
-**Teoria:** [Médias móveis e MACD](../temas/medias-moveis-e-macd.md)
+**Teoria:** [Médias móveis e MACD](../temas/medias-moveis-e-macd.md) · **Foto da ficha:** [img/trade004-ficha.jpg](img/trade004-ficha.jpg)
 
 ## Regras
 - **MACD:** [CONFERIR] parece ser o cruzamento do MACD com a **linha zero**.

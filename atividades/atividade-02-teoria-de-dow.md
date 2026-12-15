@@ -7,7 +7,7 @@ tags: [atividade, alos3, teoria-de-dow, boleta]
 # Atividade 2 (Trade002): Tendências de Dow
 
 **Ativo:** ALOS3 · **Janela no cabeçalho da ficha:** 01/10/2025 a 30/10/2026 [CONFERIR: a ficha 1 usa 30/10/2025] · **1 ação por operação**
-**Teoria:** [Teoria de Dow](../temas/teoria-de-dow.md)
+**Teoria:** [Teoria de Dow](../temas/teoria-de-dow.md) · **Foto da ficha:** [img/trade002-ficha.jpg](img/trade002-ficha.jpg)
 
 ## Ficha como foi preenchida [ficha]
 | Op. | Compra | Preço | Venda | Preço | Dias | Lucro R$ | % |

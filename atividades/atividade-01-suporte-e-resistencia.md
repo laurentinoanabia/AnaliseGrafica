@@ -7,7 +7,7 @@ tags: [atividade, alos3, suporte, resistencia, boleta]
 # Atividade 1 (Trade001): Suporte e Resistência
 
 **Ativo:** ALOS3 (Allos) · **Janela da ficha:** 30/10/2025 a 30/10/2026 · **1 ação por operação** · **Ferramenta:** TradingView
-**Teoria:** [Suporte e resistência](../temas/suporte-e-resistencia.md)
+**Teoria:** [Suporte e resistência](../temas/suporte-e-resistencia.md) · **Foto da ficha:** [img/trade001-ficha.jpg](img/trade001-ficha.jpg)
 
 ## Ficha como foi preenchida [ficha]
 | Op. | Compra | Preço | Venda | Preço | Dias | Lucro R$ | % |
