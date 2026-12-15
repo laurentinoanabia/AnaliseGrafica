@@ -5,6 +5,7 @@
 - [x] Cap. 5 — Suportes e Resistências ([resumo](resumos/cap05-suportes-e-resistencias.md))
 - [x] Cap. 6 — Linhas de Tendência ([resumo](resumos/cap06-linhas-de-tendencia.md))
 - [x] Cap. 7 — Volume ([resumo](resumos/cap07-volume.md))
+- [x] Cap. 11 — Médias Móveis ([resumo](resumos/cap11-medias-moveis.md) · [Word](resumos/resumo-cap11-medias-moveis.docx))
 
 ## Aulas
 - [x] Tendências, fases, ângulo e volume ([notas](aulas/aula-tendencias-e-volume.md))
@@ -26,3 +27,4 @@
 - **2026-11-26** — Resumo dos 4 capítulos em 1 página, em duas versões (tópicos e cola).
 - **2026-11-26** — Resumo do cap. 3 (Teoria de Dow) em parágrafos, arquivo Word de 1 página.
 - **2026-12-03** — TIMS3: cruzamento de médias móveis 9 e 21 (MA Cross), 5 operações, +0,70%.
+- **2026-12-03** — Resumo do cap. 11 (Médias Móveis) em Word e em tópicos, ligado ao exercício das médias 9 e 21 da TIMS3.

@@ -15,12 +15,13 @@ Acompanhar as aulas, seguir o material do curso, escrever resumos e guardar as a
 | [Cap. 5](resumos/cap05-suportes-e-resistencias.md) | Suportes e Resistências |
 | [Cap. 6](resumos/cap06-linhas-de-tendencia.md) | Linhas de Tendência |
 | [Cap. 7](resumos/cap07-volume.md) | Volume |
+| [Cap. 11](resumos/cap11-medias-moveis.md) | Médias Móveis |
 
 **Resumo completo para imprimir (caps. 3, 5, 6 e 7):** [PDF](resumos/resumo-capitulos-3-5-6-7.pdf) · [HTML](resumos/resumo-capitulos-3-5-6-7.html)
 
 **Resumo em 1 página:** [versão em tópicos](resumos/resumo-1-pagina-versao-topicos.pdf) · [versão cola (tabela + desenhos)](resumos/resumo-1-pagina-versao-cola.pdf)
 
-**Cap. 3 em texto corrido (Word, 1 página):** [resumo-cap3-teoria-de-dow.docx](resumos/resumo-cap3-teoria-de-dow.docx)
+**Em texto corrido (Word):** [Cap. 3 — Teoria de Dow](resumos/resumo-cap3-teoria-de-dow.docx) · [Cap. 11 — Médias Móveis](resumos/resumo-cap11-medias-moveis.docx)
 
 Também: [glossário de termos](resumos/glossario.md) (tradução literal do livro → termo usado no mercado brasileiro).
 
@@ -32,6 +33,18 @@ Também: [glossário de termos](resumos/glossario.md) (tradução literal do liv
 - [Exercício 1 — ALOS3 (boleta)](atividades/exercicio-01-alos3.md)
 - [Exercício 2 — ALOS3, Tendências de Dow (Trade002)](atividades/exercicio-02-alos3-dow.md) · [planilha](atividades/exercicio-02-alos3-dow.xlsx)
 - Exercício 3 — Relatórios + boletas (B&H, Teórica, Dow para iniciantes): [ALOS3 (PDF)](atividades/exercicio-03-relatorio-alos3.pdf) · [TIMS3 (PDF)](atividades/exercicio-03-relatorio-tims3.pdf) · [planilha com as duas boletas](atividades/exercicio-03-boletas-alos3-tims3.xlsx)
+- Exercício 3b — Cruzamento de médias móveis 9 e 21 (M&M e M&P): [ALOS3 (PDF)](atividades/exercicio-03-alos3-medias-9-21.pdf) · [HTML](atividades/exercicio-03-alos3-medias-9-21.html) · [TIMS3 (PDF)](atividades/exercicio-03-tims3-medias-9-21.pdf) · [HTML](atividades/exercicio-03-tims3-medias-9-21.html)
+
+### Painéis interativos
+Gráficos em HTML (fechamento, médias de 9 e 21, volume e operações marcadas; passe o mouse para ver os valores):
+- [ALOS3 — médias 9 e 21](paineis/painel-alos3-medias-9-21.html)
+- [TIMS3 — médias 9 e 21](paineis/painel-tims3-medias-9-21.html)
+
+### Dados
+Cotações diárias e semanais (Yahoo Finance, sem ajuste de proventos) em [atividades/dados](atividades/dados/).
+
+### Versões antigas
+[Relatórios longos do exercício 3](versoes-antigas/), substituídos pelos PDFs. A da TIMS3 ainda mostra a boleta Dow antiga, com 3 operações.
 
 ### [Progresso](progresso.md)
 
@@ -40,4 +53,4 @@ Também: [glossário de termos](resumos/glossario.md) (tradução literal do liv
 - Nova atividade: crie `atividades/exercicio-NN-ativo.md`.
 - Atualize o [progresso](progresso.md) ao final de cada semana.
 
-> Os PDFs do curso são material protegido por direitos autorais e **não** ficam neste repositório. Aqui ficam só resumos e anotações próprias.
+> Os PDFs do livro usado no curso são material protegido por direitos autorais e **não** ficam neste repositório (os PDFs aqui são relatórios e resumos próprios). Aqui ficam só resumos e anotações próprias.
