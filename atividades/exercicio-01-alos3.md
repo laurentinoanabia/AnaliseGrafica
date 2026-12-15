@@ -39,10 +39,10 @@
 | S&R2 | 22/12/2025 | 27,38 | 27/02/2026 | 32,69 | 67 | 5,31 | 19,39% |
 | S&R3 | 31/03/2026 | 30,34 | 17/04/2026 | 33,80 | 17 | 3,46 | 11,40% |
 | S&R4 | 18/08/2026 | 25,37 | 08/09/2026 | 29,22 | 21 | 3,85 | 15,18% |
-| S&R5 | 28/09/2026 | 28,57 | 08/10/2026 | 35,83 | **10** | 7,26 | **25,41%** |
-| **Total** | | 136,39 | | | **130** | **+23,96** | **17,57%** |
+| S&R5 | 28/09/2026 | 28,57 | 09/10/2026 | 35,83 | 11 | 7,26 | **25,41%** |
+| **Total** | | 136,39 | | | **131** | **+23,96** | **17,57%** |
 
-> Correções em relação à boleta em papel: S&R5 = **25,41%** (estava 25,88%) e **10 dias** (estava 11), o que leva o total a **130 dias** (estava 131).
+> Correções em relação à boleta em papel: S&R5 = **25,41%** (estava 25,88%). A venda a 35,83 foi no fechamento de **09/10/2026** (no papel está 08/10), então os 11 dias e o total de 131 dias da boleta estão certos. Versão revisada: [atividade-01](atividade-01-suporte-e-resistencia.md).
 
 **Pay off** = lucro das séries ÷ investimento total das séries = 23,96 ÷ 136,39 = **17,57%**.
 
@@ -50,7 +50,7 @@
 | Estratégia | Resultado | Dias posicionada |
 |---|---|---|
 | Teórica (limite máximo) | +46,62% | 356 |
-| Suporte e Resistência | **+17,57%** | 130 |
+| Suporte e Resistência | **+17,57%** | 131 |
 | Buy and Hold | −4,97% | 365 |
 
 **Conclusão:** as 5 operações de S&R superaram o Buy and Hold em mais de 22 pontos percentuais, ficando posicionadas só ~36% do tempo. A estratégia Teórica é inalcançável na prática (exige acertar o mínimo e o máximo exatos) e serve de teto de referência.

@@ -8,6 +8,11 @@ Acompanhar as aulas, seguir o material do curso, escrever resumos e guardar as a
 
 ## Índice
 
+### Material organizado por tema (dez/2026)
+Teoria, atividades 1 a 6 com correções, perguntas de treino e gabarito: **[índice do material](indice.md)**.
+- Temas: [Suporte e resistência](temas/suporte-e-resistencia.md) · [Teoria de Dow](temas/teoria-de-dow.md) · [Volume e OBV](temas/volume-e-obv.md) · [Médias móveis e MACD](temas/medias-moveis-e-macd.md) · [IFR](temas/ifr.md) · [Bollinger](temas/bollinger.md) · [Padrões gráficos](temas/padroes-graficos.md)
+- Atividades (Trade001 a Trade006): [1](atividades/atividade-01-suporte-e-resistencia.md) · [2](atividades/atividade-02-teoria-de-dow.md) · [3](atividades/atividade-03-medias-moveis.md) · [4](atividades/atividade-04-macd.md) · [5](atividades/atividade-05-ifr-obv-bollinger.md) · [6](atividades/atividade-06-padroes-graficos.md)
+
 ### Resumos do material (Pring, *Análise Técnica Explicada*)
 | Capítulo | Tema |
 |---|---|
