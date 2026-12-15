@@ -15,7 +15,7 @@
 |---|---|---|---|
 | 1 | [ALOS3 — boleta](atividades/exercicio-01-alos3.md) | Boleta feita; análise gráfica a completar | S&R +17,57% × B&H −4,97% |
 | 2 | [ALOS3 — boleta Dow (Trade002)](atividades/exercicio-02-alos3-dow.md) | Boleta preenchida; conferir no TradingView | Dow +1,18% × B&H −4,97% |
-| 3 | Relatórios [ALOS3](atividades/exercicio-03-relatorio-alos3.pdf) e [TIMS3](atividades/exercicio-03-relatorio-tims3.pdf) + boletas | Prontos; conferir no TradingView | ALOS3: Dow +9,83% × BALOS3: Dow +1,18% × B&H −4,97%H −4,97% · TIMS3: Dow +2,34% × B&H −23,26% |
+| 3 | Relatórios [ALOS3](atividades/exercicio-03-relatorio-alos3.pdf) e [TIMS3](atividades/exercicio-03-relatorio-tims3.pdf) + boletas | Prontos; conferir no TradingView | ALOS3: Dow +9,83% × B&H −4,97% · TIMS3: Dow +2,34% × B&H −23,26% |
 
 ## Diário
 - **2026-11-23** — Repositório criado com resumos dos caps. 3, 5, 6 e 7, notas de aula e o exercício 1 (ALOS3).
@@ -28,3 +28,4 @@
 - **2026-11-26** — Resumo do cap. 3 (Teoria de Dow) em parágrafos, arquivo Word de 1 página.
 - **2026-12-03** — TIMS3: cruzamento de médias móveis 9 e 21 (MA Cross), 5 operações, +0,70%.
 - **2026-12-03** — Resumo do cap. 11 (Médias Móveis) em Word e em tópicos, ligado ao exercício das médias 9 e 21 da TIMS3.
+- **2026-12-15** — Material organizado por tema (Dow, S&R, volume e OBV, médias e MACD, IFR, Bollinger, padrões gráficos) e atividades 1 a 6 (Trade001–Trade006) com correções conferidas nas cotações, perguntas de treino e gabarito, para o quiz de 17/12.
