@@ -10,6 +10,8 @@ tags: [atividade, alos3, ifr, obv, bollinger, boleta]
 **Teoria:** [IFR](../temas/ifr.md) · [Volume e OBV](../temas/volume-e-obv.md) · [Bollinger](../temas/bollinger.md)
 **Fotos:** [ficha](img/trade005-ficha.jpg) · [folha de apoio](img/trade005-folha-de-apoio.jpg)
 
+> **Estudo completo** (resumo frente e verso, indicadores calculados e episódios em ALOS3 e TIMS3): [exercicio-05-obv-ifr-bollinger/](exercicio-05-obv-ifr-bollinger/README.md).
+
 ## Regras [ficha e folha de apoio]
 - **IFR:** zonas 80–100 sobrecomprado ("caro") e 0–20 sobrevendido ("barato"). [CONFERIR] Regra exata de entrada e saída.
 - **OBV:** compra quando o preço faz fundo mais baixo e o OBV fundo mais alto (divergência altista); venda na divergência baixista.
