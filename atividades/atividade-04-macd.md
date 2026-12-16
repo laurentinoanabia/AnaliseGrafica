@@ -9,6 +9,8 @@ tags: [atividade, alos3, macd, linha-de-sinal, boleta]
 **Ativo:** ALOS3 · **Janela no cabeçalho da ficha:** 01/10/2025 a 30/10/2026 · **1 ação por operação**
 **Teoria:** [Médias móveis e MACD](../temas/medias-moveis-e-macd.md) · **Foto da ficha:** [img/trade004-ficha.jpg](img/trade004-ficha.jpg)
 
+> **Versão calculada pregão a pregão** (11 operações de MACDS na ALOS3, +33,81%; também TIMS3): [exercicio-04-macd/](exercicio-04-macd/README.md).
+
 ## Regras
 - **MACD:** [CONFERIR] parece ser o cruzamento do MACD com a **linha zero**.
 - **MACDS:** cruzamento do MACD com a **linha de sinal** (MME 9 do MACD).
